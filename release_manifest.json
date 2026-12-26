@@ -1,0 +1,18 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-26",
+ "game": "Ousama Monogatari (Japan) / RO3J99 / Wii (ISO)",
+ "asset": "Ousama_Monogatari_Wii_KO_v1.0.xdelta",
+ "asset_size": 94488767,
+ "asset_sha256": "1828ee884bf970054e02ba479283ba77b9e6d9c96e87d56b58c4ddf6d8196638",
+ "xdelta_options": "xdelta3 -e -0 -S none -A -B 2147483648 (no compression, no secondary compression, no application header)",
+ "source_iso_size": 4699979776,
+ "source_iso_md5": "5c541821de34de5b95ea409e0de3b695",
+ "source_iso_sha1": "397857145adf73206830724f6f410c24f510aa04",
+ "source_iso_sha256": "c59b027ba5d1ea717d43d9894fafd6c9283342d1ec930f97ee9f614c8501c38f",
+ "source_rvz_md5": "e1cae883eb8033ecaa2c46633314d452",
+ "output_iso_size": 4699979776,
+ "output_iso_md5": "c965fe096b55b0e7f304c35686b56db0",
+ "output_iso_sha1": "687e4aa27b8fd824285f0c689862f308db498a63",
+ "output_iso_sha256": "35d63bd9bd9288f7b759cdae9a34c943eea11800855ba9352f6067a60f108409"
+}

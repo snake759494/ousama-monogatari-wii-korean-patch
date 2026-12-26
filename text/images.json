@@ -1,0 +1,489 @@
+{
+"8": {
+"md5": "c53d6f21b4a40c3024760d80a4816761",
+"w": 96,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\0layout04.pac|0YesNo.arc|YesNo/timg/No_A.tpl",
+"ext/files/sys/Layout/0\\0layout04_S.pac|0YesNo_S.arc|YesNo_S/timg/No_A.tpl",
+"ext/files/sys/Layout/0\\0layout05_S.pac|0YesNo_S.arc|YesNo_S/timg/No_A.tpl",
+"ext/files/sys/Layout/0\\YesNo.arc|YesNo/timg/No_A.tpl",
+"ext/files/sys/Layout/0\\YesNo_S.arc|YesNo_S/timg/No_A.tpl"
+]
+},
+"9": {
+"md5": "3b96ee040f1dbcaeb29e83e9ae941d92",
+"w": 96,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\0layout04.pac|0YesNo.arc|YesNo/timg/No_B.tpl",
+"ext/files/sys/Layout/0\\0layout04_S.pac|0YesNo_S.arc|YesNo_S/timg/No_B.tpl",
+"ext/files/sys/Layout/0\\0layout05_S.pac|0YesNo_S.arc|YesNo_S/timg/No_B.tpl",
+"ext/files/sys/Layout/0\\YesNo.arc|YesNo/timg/No_B.tpl",
+"ext/files/sys/Layout/0\\YesNo_S.arc|YesNo_S/timg/No_B.tpl"
+]
+},
+"10": {
+"md5": "74422d0ac94c98c73c61e442e05c9ede",
+"w": 72,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\0layout04.pac|0YesNo.arc|YesNo/timg/Yes_A.tpl",
+"ext/files/sys/Layout/0\\0layout04_S.pac|0YesNo_S.arc|YesNo_S/timg/Yes_A.tpl",
+"ext/files/sys/Layout/0\\0layout05_S.pac|0YesNo_S.arc|YesNo_S/timg/Yes_A.tpl",
+"ext/files/sys/Layout/0\\YesNo.arc|YesNo/timg/Yes_A.tpl",
+"ext/files/sys/Layout/0\\YesNo_S.arc|YesNo_S/timg/Yes_A.tpl"
+]
+},
+"11": {
+"md5": "3d1c980bcac29b4b01d319eaf4f711fa",
+"w": 72,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\0layout04.pac|0YesNo.arc|YesNo/timg/Yes_B.tpl",
+"ext/files/sys/Layout/0\\0layout04_S.pac|0YesNo_S.arc|YesNo_S/timg/Yes_B.tpl",
+"ext/files/sys/Layout/0\\0layout05_S.pac|0YesNo_S.arc|YesNo_S/timg/Yes_B.tpl",
+"ext/files/sys/Layout/0\\YesNo.arc|YesNo/timg/Yes_B.tpl",
+"ext/files/sys/Layout/0\\YesNo_S.arc|YesNo_S/timg/Yes_B.tpl"
+]
+},
+"27": {
+"md5": "de6f9f61891c17e8ffdc17ab8137b35d",
+"w": 198,
+"h": 20,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\0MenuQuestResult0.arc|MenuQuestResult0/timg/RZ_kek_okurimono.tpl",
+"ext/files/sys/Layout/0\\0MenuQuestResult0_S.arc|MenuQuestResult0_S/timg/RZ_kek_okurimono.tpl"
+]
+},
+"66": {
+"md5": "fab65bab9bc26760ff3237759740a16d",
+"w": 288,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\Gallery.arc|Gallery/timg/title.tpl",
+"ext/files/sys/Layout/0\\Gallery_S.arc|Gallery_S/timg/title.tpl"
+]
+},
+"67": {
+"md5": "8299ad358e828a4abf5c0ce9857ca4e9",
+"w": 252,
+"h": 36,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\JobTop.arc|JobTop/timg/title.tpl",
+"ext/files/sys/Layout/0\\JobTop_S.arc|JobTop_S/timg/title.tpl"
+]
+},
+"68": {
+"md5": "0595e44ffae0e5999a28b953deadc025",
+"w": 348,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuAlarm.arc|MenuAlarm/timg/title_alarm.tpl",
+"ext/files/sys/Layout/0\\MenuAlarm_S.arc|MenuAlarm_S/timg/title_alarm.tpl"
+]
+},
+"69": {
+"md5": "a0517f3b7947f195cf213f35fdd73a70",
+"w": 459,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuCastlePicture0.arc|MenuCastlePicture0/timg/title.tpl",
+"ext/files/sys/Layout/0\\MenuCastlePicture0_S.arc|MenuCastlePicture0_S/timg/title.tpl"
+]
+},
+"70": {
+"md5": "5c0c63b1d24993d86fa908e70f40332a",
+"w": 158,
+"h": 38,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuDevelopment.arc|MenuDevelopment/timg/KJ_title.tpl",
+"ext/files/sys/Layout/0\\MenuDevelopment_S.arc|MenuDevelopment_S/timg/KJ_title.tpl"
+]
+},
+"71": {
+"md5": "6a802454bae726287924fe01fa5cee20",
+"w": 150,
+"h": 36,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuGuardian0.arc|MenuGuardian0/timg/BG_title.tpl",
+"ext/files/sys/Layout/0\\MenuGuardian0_S.arc|MenuGuardian0_S/timg/BG_title.tpl"
+]
+},
+"72": {
+"md5": "ea1a0290a3d544409f58f0fa14f8bfa8",
+"w": 180,
+"h": 64,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuItem.arc|MenuItem/timg/ST_OFFtab_blueprint.tpl",
+"ext/files/sys/Layout/0\\MenuItem_S.arc|MenuItem_S/timg/ST_OFFtab_blueprint.tpl"
+]
+},
+"73": {
+"md5": "85b8350050c0abcccd444374e4125945",
+"w": 180,
+"h": 64,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuItem.arc|MenuItem/timg/ST_OFFtab_booty.tpl",
+"ext/files/sys/Layout/0\\MenuItem_S.arc|MenuItem_S/timg/ST_OFFtab_booty.tpl"
+]
+},
+"74": {
+"md5": "88da357ce82319b9b00090bbe269b3d5",
+"w": 168,
+"h": 64,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuItem.arc|MenuItem/timg/ST_OFFtab_precious.tpl",
+"ext/files/sys/Layout/0\\MenuItem_S.arc|MenuItem_S/timg/ST_OFFtab_precious.tpl"
+]
+},
+"75": {
+"md5": "207be42139f25606311a6b59649daad7",
+"w": 180,
+"h": 64,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuItemblueprint.arc|MenuItemblueprint/timg/ST_ONtab_blueprint.tpl",
+"ext/files/sys/Layout/0\\MenuItemblueprint_S.arc|MenuItemblueprint_S/timg/ST_ONtab_blueprint.tpl"
+]
+},
+"76": {
+"md5": "785e27339aefba4a0d306f4cc465e73a",
+"w": 168,
+"h": 64,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuItemPrecious0.arc|MenuItemPrecious0/timg/ST_ONtab_precious.tpl",
+"ext/files/sys/Layout/0\\MenuItemPrecious0_S.arc|MenuItemPrecious0_S/timg/ST_ONtab_precious.tpl"
+]
+},
+"78": {
+"md5": "0674d43f458515bd1d8bc7076f3fdf55",
+"w": 134,
+"h": 38,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuKingdomStatus.arc|MenuKingdomStatus/timg/KI_title.tpl",
+"ext/files/sys/Layout/0\\MenuKingdomStatus_S.arc|MenuKingdomStatus_S/timg/KI_title.tpl"
+]
+},
+"82": {
+"md5": "63afbf3d69eefa4c32187b6d3abbedff",
+"w": 224,
+"h": 40,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuLoad0.arc|MenuLoad0/timg/LD_load.tpl",
+"ext/files/sys/Layout/0\\MenuLoad0_S.arc|MenuLoad0_S/timg/LD_load.tpl"
+]
+},
+"84": {
+"md5": "df121265fe54b2c83d4fe01fd6b48b88",
+"w": 286,
+"h": 42,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuMap.arc|MenuMap/timg/Title_KingdamG.tpl",
+"ext/files/sys/Layout/0\\MenuMap_S.arc|MenuMap_S/timg/Title_KingdamG.tpl"
+]
+},
+"85": {
+"md5": "68d236fe8d2d705b3942dbdc9e41eb9d",
+"w": 322,
+"h": 42,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuMap.arc|MenuMap/timg/Title_Qestinfo.tpl",
+"ext/files/sys/Layout/0\\MenuMap_S.arc|MenuMap_S/timg/Title_Qestinfo.tpl"
+]
+},
+"86": {
+"md5": "9452cb1a2377ba8b40a298404b84615f",
+"w": 252,
+"h": 42,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuMap.arc|MenuMap/timg/Title_Worldmap.tpl",
+"ext/files/sys/Layout/0\\MenuMap_S.arc|MenuMap_S/timg/Title_Worldmap.tpl"
+]
+},
+"87": {
+"md5": "52b26bdf9a808b377ee9b57eb157a499",
+"w": 476,
+"h": 40,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuName.arc|MenuName/timg/NM_namaewo.tpl",
+"ext/files/sys/Layout/0\\MenuName_S.arc|MenuName_S/timg/NM_namaewo.tpl"
+]
+},
+"88": {
+"md5": "978ecebde8ea9f24153f28eac027944c",
+"w": 336,
+"h": 32,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/push_A.tpl"
+]
+},
+"89": {
+"md5": "7d71e811d9b18ac43122f3cc8f89ea6c",
+"w": 112,
+"h": 26,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_continue_f.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_continue_f.tpl"
+]
+},
+"90": {
+"md5": "c6f96b8fef3cf2544cb775a017816734",
+"w": 108,
+"h": 22,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_continue_m.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_continue_m.tpl"
+]
+},
+"91": {
+"md5": "24fc2000805d2dac8572dfd91161ce48",
+"w": 108,
+"h": 26,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_option_f.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_option_f.tpl"
+]
+},
+"92": {
+"md5": "d6f2bbaa938ceba5d7f13bea8bd936b4",
+"w": 104,
+"h": 22,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_option_m.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_option_m.tpl"
+]
+},
+"93": {
+"md5": "68951762ca8dc7ea9acd79c080a1402f",
+"w": 112,
+"h": 26,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_start_f.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_start_f.tpl"
+]
+},
+"94": {
+"md5": "3fd42c1a783473f5ef3afb37cee20c1b",
+"w": 108,
+"h": 22,
+"f": "CMPR",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title.arc|MenuNEW_Title/timg/T_start_m.tpl",
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/T_start_m.tpl"
+]
+},
+"96": {
+"md5": "9b02506b97fdc369e886afa548bd6ffb",
+"w": 352,
+"h": 40,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuNEW_Title_S.arc|MenuNEW_Title_S/timg/push_A.tpl"
+]
+},
+"98": {
+"md5": "68e226735709854c84887dc4f84cdf4f",
+"w": 198,
+"h": 36,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuQuest0.arc|MenuQuest0/timg/title.tpl",
+"ext/files/sys/Layout/0\\MenuQuest0_S.arc|MenuQuest0_S/timg/title.tpl"
+]
+},
+"99": {
+"md5": "cdfff7263f29289ebc52e3e9de48e791",
+"w": 164,
+"h": 36,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuResult.arc|MenuResult/timg/RZ_kik_senrihin.tpl",
+"ext/files/sys/Layout/0\\MenuResult_S.arc|MenuResult_S/timg/RZ_kik_senrihin.tpl"
+]
+},
+"100": {
+"md5": "eaac304014187111add21034bd3da69b",
+"w": 104,
+"h": 40,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuSave0.arc|MenuSave0/timg/SV_title.tpl",
+"ext/files/sys/Layout/0\\MenuSave0_S.arc|MenuSave0_S/timg/SV_title.tpl"
+]
+},
+"101": {
+"md5": "52d9c6559842643b881ecb2784b0e1c0",
+"w": 282,
+"h": 44,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuSetting1.arc|MenuSetting1/timg/CF_title.tpl",
+"ext/files/sys/Layout/0\\MenuSetting1_S.arc|MenuSetting1_S/timg/CF_title.tpl"
+]
+},
+"102": {
+"md5": "7e9071c7efce3da16455ca3b051b2d7b",
+"w": 100,
+"h": 36,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\MenuTreasure0.arc|MenuTreasure0/timg/TS_title.tpl",
+"ext/files/sys/Layout/0\\MenuTreasure0_S.arc|MenuTreasure0_S/timg/TS_title.tpl"
+]
+},
+"105": {
+"md5": "5f9b2c05c729c38880335de8985d3a35",
+"w": 282,
+"h": 34,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\top.arc|top/timg/title.tpl",
+"ext/files/sys/Layout/0\\top_S.arc|top_S/timg/title.tpl"
+]
+},
+"106": {
+"md5": "25e9eaaf1ebf19c822c78c29de305d4c",
+"w": 110,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\wideSysWindow.arc|wideSysWindow/timg/sys_no_A.tpl",
+"ext/files/sys/Layout/0\\wideSysWindow_S.arc|wideSysWindow_S/timg/sys_no_A.tpl"
+]
+},
+"107": {
+"md5": "8428e39cf93aaea2614d7e6a597e4b8a",
+"w": 110,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\wideSysWindow.arc|wideSysWindow/timg/sys_no_B.tpl",
+"ext/files/sys/Layout/0\\wideSysWindow_S.arc|wideSysWindow_S/timg/sys_no_B.tpl"
+]
+},
+"108": {
+"md5": "b10f050e6b31c848518b8a33f7fee42f",
+"w": 90,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\wideSysWindow.arc|wideSysWindow/timg/sys_yes_A.tpl",
+"ext/files/sys/Layout/0\\wideSysWindow_S.arc|wideSysWindow_S/timg/sys_yes_A.tpl"
+]
+},
+"109": {
+"md5": "9521c1f46d1526be440778b29dd15224",
+"w": 90,
+"h": 50,
+"f": "5A3",
+"use": [
+"ext/files/sys/Layout/0\\wideSysWindow.arc|wideSysWindow/timg/sys_yes_B.tpl",
+"ext/files/sys/Layout/0\\wideSysWindow_S.arc|wideSysWindow_S/timg/sys_yes_B.tpl"
+]
+},
+"110": {
+"md5": "a40d3c3b795eb7ad3bb9659e6baec72d",
+"w": 192,
+"h": 64,
+"f": "5A3",
+"use": [
+"ext/files/sys/save_banner/0save_banner.brres|0savebanner01"
+]
+},
+"111": {
+"md5": "723d08ef6237b981655f5072f402ec2b",
+"w": 640,
+"h": 480,
+"f": "565",
+"use": [
+"ext/files/wii/strap/strap0.brres|strapA"
+]
+},
+"112": {
+"md5": "adf17c9a7e2c00521e81d7a89b58c264",
+"w": 640,
+"h": 480,
+"f": "565",
+"use": [
+"ext/files/wii/strap/strap0.brres|strapB"
+]
+},
+"L764": {
+"md5": "3cf84bfb4fa406d370c8547d7b1066e9",
+"use": [
+"sys/Layout/0/MenuItemBooty.arc|MenuItemBooty/timg/ST_ONtab_booty.tpl",
+"sys/Layout/0/MenuItemBooty_S.arc|MenuItemBooty_S/timg/ST_ONtab_booty.tpl"
+],
+"w": 180,
+"h": 64,
+"f": "CMPR"
+},
+"L976": {
+"md5": "91e874a83c6b177cb7e9cd81c352411e",
+"use": [
+"sys/Layout/0/Operation.arc|Operation/timg/Opr_Font_Nuncha.tpl",
+"sys/Layout/0/Operation_S.arc|Operation_S/timg/Opr_Font_Nuncha.tpl"
+],
+"w": 204,
+"h": 26,
+"f": "5A3"
+},
+"L977": {
+"md5": "65b94180d1f4c55afa63e08259a8a6d6",
+"use": [
+"sys/Layout/0/Operation.arc|Operation/timg/Opr_Font_Title.tpl",
+"sys/Layout/0/Operation_S.arc|Operation_S/timg/Opr_Font_Title.tpl"
+],
+"w": 256,
+"h": 36,
+"f": "5A3"
+},
+"L978": {
+"md5": "973e763a3abd6567a2d6712d6a5cd04f",
+"use": [
+"sys/Layout/0/Operation.arc|Operation/timg/Opr_Font_Wiiremo.tpl",
+"sys/Layout/0/Operation_S.arc|Operation_S/timg/Opr_Font_Wiiremo.tpl"
+],
+"w": 212,
+"h": 26,
+"f": "5A3"
+},
+"M197": {
+"md5": "a0e95799e95b430894d4a1c7621d32a5",
+"use": [
+"map/ms/blCarpet_JP.pac|blCarpet_JP.brres|JP_TitleFlag_00",
+"map/ms/blCarpet_JPNoWeight.pac|blCarpet_JPNoWeight.brres|JP_TitleFlag_00"
+],
+"w": 512,
+"h": 256,
+"f": "CMPR"
+}
+}

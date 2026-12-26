@@ -1,0 +1,25 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.iso
+*.rvz
+*.wbfs
+*.7z
+*.xdelta
+ext/
+patch/
+patch_sys/
+img/
+x/
+
+# 글꼴·외부 실행 파일
+*.ttf
+*.otf
+*.exe
+fonts/
+
+# 작업 산출물 (원문이 들어 있음)
+text/jobs/
+text/*.src.json
+text/units.json
+text/codemap.json
+__pycache__/
+*.pyc

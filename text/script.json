@@ -1,0 +1,548 @@
+[
+[
+"event/script/event/CH04_EVT_100.vmc0",
+20996,
+30,
+"여기부터 도브로크 왕국.\r\n"
+],
+[
+"event/script/event/CH04_EVT_200.vmc0",
+21124,
+28,
+"여기부터 시시카바부 왕국"
+],
+[
+"event/script/event/CH05_EVT_350.vmc0",
+5604,
+26,
+"롱소바주 보스전 연출"
+],
+[
+"event/script/event/CH06_EVT_011.vmc0",
+5628,
+66,
+"CH06_EVT_011\r\n『길을 막던 연필이 굴러가 앞으로 갈 수 있게 된다』"
+],
+[
+"event/script/quest/QT01_EVT_010.vmc0",
+29084,
+10,
+" ,000 볼"
+],
+[
+"event/script/quest/QT03_EVT_002.vmc0",
+43348,
+16,
+"말장난을 한다."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+32688,
+20,
+"준비～………땅!!"
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+32744,
+60,
+"공작인간 찾기 게임이 하고 싶어지면\r\n또 와 주세요."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+32820,
+48,
+"임금님, 공작인간 찾기 게임 안 할래용?"
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+32872,
+28,
+"해냈네. 당신 굉장하다구."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+32988,
+52,
+"그럼 잠깐 준비할 테니까\r\n임금님 기다려 줘."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+33048,
+50,
+"임금님은 모두를 찾아낼\r\n자신이 있어용?"
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+33484,
+52,
+"의욕이 넘치네용.\r\n그럼 준비는 됐지용…"
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+33640,
+72,
+"이 게임은 제한 시간 ○○ 안에\r\n공작인간 3명을 찾는 게임이에용."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+33716,
+52,
+"세 명째를 찾았다.\r\n이걸로 공작인간을 다 찾았다."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+33988,
+30,
+"한 명 찾았다.\r\n앞으로 2명."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+34020,
+30,
+"두 명 찾았다.\r\n앞으로 1명."
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+34064,
+53,
+"공작인간 찾기 게임 안 할래용?\r\n예 / 아니요"
+],
+[
+"event/script/quest/QT05_EVT_016.vmc0",
+34128,
+14,
+"그래용…"
+],
+[
+"event/script/sub/SB01_EVT_022.vmc0",
+25060,
+32,
+"SB01_EVT_022\r\n『진저 나타나다』"
+],
+[
+"event/script/sub/SB01_EVT_025.vmc0",
+25032,
+32,
+"SB01_EVT_025\r\n『태풍 일가 습격』"
+],
+[
+"event/script/sub/SB02_EVT_017.vmc0",
+5388,
+38,
+"SB02_EVT_017\r\n『오믈렛전 마지막 문제』"
+],
+[
+"event/script/sub/SB02_EVT_019.vmc0",
+5604,
+26,
+"SB02_EVT_019\r\n『더미１』"
+],
+[
+"event/script/sub/SB03_EVT_016.vmc0",
+5604,
+38,
+"SB03_EVT_016\r\n『재해 발생, 더미3』"
+],
+[
+"event/script/sub/SB03_EVT_017.vmc0",
+5604,
+38,
+"SB03_EVT_017\r\n『재해 발생, 더미2』"
+],
+[
+"event/script/sub/SB03_EVT_018.vmc0",
+5604,
+38,
+"SB03_EVT_018\r\n『재해 발생, 더미1』"
+],
+[
+"event/script/sub/SB03_EVT_030.vmc0",
+5628,
+46,
+"SB03_EVT_030\r\n『M씨 BGM 변경 모드 획득』"
+],
+[
+"event/script/sub/SB03_EVT_031.vmc0",
+5628,
+36,
+"SB03_EVT_031\r\n『M씨 BGM 변경』"
+],
+[
+"event/script/sub/SB04_EVT_019.vmc0",
+5604,
+38,
+"SB04_EVT_019\r\n『코코모 파인의 고민2』"
+],
+[
+"event/script/sub/SB04_EVT_026.vmc0",
+5604,
+42,
+"SB04_EVT_026\r\n『마텔 데이지의 고민3』"
+],
+[
+"event/script/sub/SB04_EVT_027.vmc0",
+5660,
+34,
+"SB04_EVT_027\r\n『코로보의 어머니』"
+],
+[
+"event/script/sub/SB04_EVT_028.vmc0",
+5604,
+32,
+"SB04_EVT_028\r\n『코로보의 집』"
+],
+[
+"event/script/sub/SB04_EVT_029.vmc0",
+5604,
+26,
+"SB04_EVT_029\r\n『더미１』"
+],
+[
+"event/script/sub/SB05_EVT_019.vmc0",
+5604,
+26,
+"SB05_EVT_019\r\n『더미１』"
+],
+[
+"event/script/sub/SB06_EVT_017.vmc0",
+5280,
+36,
+"SB06_EVT_017\r\n『그림 획득 이벤트』"
+],
+[
+"event/script/sub/SB06_EVT_018.vmc0",
+20464,
+19,
+"그림 100장 획득!!"
+],
+[
+"event/script/sub/SB08_EVT_000.vmc0",
+5632,
+42,
+"SB08_EVT_000\r\n『오니・요상이 주의 간판』"
+],
+[
+"event/script/sub/SB08_EVT_003.vmc0",
+5632,
+42,
+"SB08_EVT_003\r\n『여기부터 도브로크 왕국』"
+],
+[
+"event/script/sub/SB08_EVT_007.vmc0",
+5604,
+48,
+"SB08_EVT_007\r\n『여기부터 롱소바주 왕국』"
+],
+[
+"event/script/sub/SB08_EVT_008.vmc0",
+5632,
+54,
+"SB08_EVT_008\r\n『여기부터 점보찬푸룽♪ 왕국』"
+],
+[
+"event/script/sub/SB08_EVT_012.vmc0",
+5660,
+28,
+"SB08_EVT_012\r\n『더미１８』"
+],
+[
+"event/script/sub/SB08_EVT_013.vmc0",
+5660,
+28,
+"SB08_EVT_013\r\n『더미１７』"
+],
+[
+"event/script/sub/SB08_EVT_015.vmc0",
+5668,
+28,
+"SB08_EVT_015\r\n『더미１５』"
+],
+[
+"event/script/sub/SB08_EVT_016.vmc0",
+5696,
+28,
+"SB08_EVT_016\r\n『더미１４』"
+],
+[
+"event/script/sub/SB08_EVT_017.vmc0",
+5696,
+28,
+"SB08_EVT_017\r\n『더미１３』"
+],
+[
+"event/script/sub/SB08_EVT_018.vmc0",
+5724,
+28,
+"SB08_EVT_018\r\n『더미１２』"
+],
+[
+"event/script/sub/SB08_EVT_021.vmc0",
+5604,
+26,
+"SB08_EVT_021\r\n『더미１』"
+],
+[
+"event/script/sub/SB08_EVT_022.vmc0",
+5604,
+26,
+"SB08_EVT_022\r\n『더미１』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14340,
+76,
+"동영상 선택(좌우 키로 변경)\r\nNo.11 --- Mov_17\r\n『왕비 스칼렛 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14420,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.12 --- Mov_18\r\n『암컷 2마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14500,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.28 --- Mov_37\r\n『롱소바주 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14604,
+72,
+"동영상 선택(좌우 키로 변경)\r\nNo.40 --- Mov_58\r\n『거대 쥐 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14680,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.16 --- Mov_22\r\n『암컷 3마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14792,
+80,
+"동영상 선택(좌우 키로 변경)\r\nNo.18 --- Mov_26\r\n『다가오는 오믈렛 병사 1』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14876,
+72,
+"동영상 선택(좌우 키로 변경)\r\nNo.22 --- Mov_31\r\n『왕비 시즈카 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+14984,
+65,
+"동영상 선택(좌우 키로 변경)\r\nNo.2 --- Mov_05\r\n『왕국 풍경』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15052,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.29 --- Mov_38\r\n『롱소바주 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15156,
+77,
+"동영상 선택(좌우 키로 변경)\r\nNo.3 --- Mov_06\r\n『하우저의 해설, 세계 1』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15236,
+74,
+"동영상 선택(좌우 키로 변경)\r\nNo.13 --- Mov_19\r\n『시시카바부 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15340,
+84,
+"동영상 선택(좌우 키로 변경)\r\nNo.32 --- Mov_41\r\n『점보찬푸룽♪ 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15428,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.37 --- Mov_45\r\n『플라잉 머신 완성』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15508,
+72,
+"동영상 선택(좌우 키로 변경)\r\nNo.21 --- Mov_29\r\n『오믈렛 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15584,
+70,
+"동영상 선택(좌우 키로 변경)\r\nNo.41 --- sp\r\n『스페셜 무비』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15672,
+77,
+"동영상 선택(좌우 키로 변경)\r\nNo.4 --- Mov_08\r\n『하우저의 해설, 세계 2』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15752,
+77,
+"동영상 선택(좌우 키로 변경)\r\nNo.8 --- Mov_14\r\n『하우저의 해설, 세계 3』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15848,
+68,
+"동영상 선택(좌우 키로 변경)\r\nNo.1 --- Mov_End\r\n『엔딩』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+15920,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.31 --- Mov_40\r\n『암컷 6마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16016,
+73,
+"동영상 선택(좌우 키로 변경)\r\nNo.36 --- Mov_44A\r\n『전국 통일과 대지진』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16092,
+80,
+"동영상 선택(좌우 키로 변경)\r\nNo.19 --- Mov_27\r\n『다가오는 오믈렛 병사 2』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16176,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.26 --- Mov_35\r\n『왕비 코코모 파인 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16256,
+80,
+"동영상 선택(좌우 키로 변경)\r\nNo.20 --- Mov_28\r\n『다가오는 오믈렛 병사 3』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16340,
+80,
+"동영상 선택(좌우 키로 변경)\r\nNo.17 --- Mov_23\r\n『플라잉 머신 설계도』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16440,
+61,
+"『동영상 확인 이벤트 실행』\r\n(B버튼으로 이벤트 끝내기)"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16504,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.24 --- Mov_33\r\n『TV런치 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16584,
+77,
+"동영상 선택(좌우 키로 변경)\r\nNo.6 --- Mov_11\r\n『왕비 애프리콧 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16664,
+74,
+"동영상 선택(좌우 키로 변경)\r\nNo.30 --- Mov_39\r\n『왕비 페르네 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16740,
+72,
+"동영상 선택(좌우 키로 변경)\r\nNo.39 --- Mov_57\r\n『거대 쥐 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16816,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.23 --- Mov_32\r\n『암컷 4마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+16912,
+84,
+"동영상 선택(좌우 키로 변경)\r\nNo.33 --- Mov_42\r\n『점보찬푸룽♪ 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17000,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.35 --- Mov_44\r\n『암컷 7마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17080,
+73,
+"동영상 선택(좌우 키로 변경)\r\nNo.5 --- Mov_09\r\n『오니킹 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17200,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.25 --- Mov_34\r\n『TV런치 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17296,
+76,
+"동영상 선택(좌우 키로 변경)\r\nNo.15 --- Mov_21\r\n『왕비 스푸모니 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17376,
+78,
+"동영상 선택(좌우 키로 변경)\r\nNo.27 --- Mov_36\r\n『암컷 5마리 수컷 1마리』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17484,
+71,
+"동영상 선택(좌우 키로 변경)\r\nNo.38 --- Mov_45A\r\n『왕비들의 갈등』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17572,
+67,
+"동영상 선택(좌우 키로 변경)\r\nNo.0 --- Mov_Op\r\n『오프닝』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17640,
+74,
+"동영상 선택(좌우 키로 변경)\r\nNo.14 --- Mov_20\r\n『시시카바부 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17716,
+82,
+"동영상 선택(좌우 키로 변경)\r\nNo.34 --- Mov_43\r\n『왕비 마텔 데이지 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17816,
+71,
+"동영상 선택(좌우 키로 변경)\r\nNo.9 --- Mov_15\r\n『도브로크 등장』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17888,
+72,
+"동영상 선택(좌우 키로 변경)\r\nNo.10 --- Mov_16\r\n『도브로크 공략』"
+],
+[
+"event/script/sub/SB08_EVT_029.vmc0",
+17972,
+77,
+"동영상 선택(좌우 키로 변경)\r\nNo.7 --- Mov_13\r\n『암컷 1마리 수컷 1마리』"
+]
+]

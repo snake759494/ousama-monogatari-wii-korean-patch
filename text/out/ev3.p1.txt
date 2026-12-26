@@ -1,0 +1,370 @@
+#960
+<voice_type = 4>단
+강의료 “<color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+딱 맞게 딱딱 받겠습니다입니다
+#961
+<call_yn><color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 내시겠습니까?
+#962
+<voice_type = 4>아쉽고도 아쉽습니다입니다<fb>임금님의 임금님이시라면
+하고 기대했습니다만…
+#963
+<voice_type = 4>돌아가고 돌아가십시오!
+#964
+<voice_type = 4>고작의 고작 <color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 푼도
+내려야 낼 수 없는 겁니까!?
+#965
+<voice_type = 4>흠흠, 확인에 또 확인을
+하나, 두울, 세엣…
+#966
+<voice_type = 4>네네
+딱 맞게 딱딱 받았습니다입니다
+#967
+<voice_type = 4>그러면 그럼
+이 세상 모습의 모양에 대해
+말하고 말씀드리겠습니다입니다
+#968
+<voice_type = 4>단, 강의는 몹시의 몹시 길어서
+이러쿵저러쿵으로 줄입니다입니다<fb>에～ 그러면 그럼,
+이러쿵저러쿵…
+#969
+<voice_type = 4>～라는 논리와 윤리를 이론으로
+계산의 계산에 계산을 한 결론<fb>그것이…
+#970
+<voice_type = 4>“이 세상은 왠지 이상한 모양”
+입니다입니다!<fb>…어떻습니까!?
+깜짝에 깜짝 놀라셨습니까?
+…네네?<fb>이 그림의 의미 말입니까?<fb>제 논리의 이론을
+응축하고 축소한 그림<fb>지금 우리가 있는…
+그렇습니다! “제 천문대”입니다!
+#971
+<voice_type = 4>…어라라?<fb>임금님의 임금님, 제 강의에
+뭔가 불안하고 불만이십니까?<fb>…확실히 확실하게
+아직도 아직인 결과의 결론입니다<fb>그러나의 그러나 하지만 그러나!<fb>제 연구의 연구는
+시작의 시작일 뿐입니다입니다<fb>저의 앞으로 이다음의 활약을
+기대에 기대하십시오!<fb>이상으로 강의는 끝의 끝입니다
+#972
+<voice_type = 4>구경만 하는 구경꾼입니까?
+#973
+<voice_type = 4>방해의 방해는
+금지입니다입니다
+#974
+<voice_type = 4>오오 임금님의 임금님<fb>제 강의를 들으러
+오고 와 주신 겁니까?<fb>그러면 천문대에서 연구 중일 때
+오시러 와 주십시오
+#975
+<voice_type = 4>단
+강의료 “<color=FFFF00FF>600<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+딱 맞게 딱딱 받겠습니다입니다
+#976
+<call_yn><color=FFFF00FF>600<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 내시겠습니까?
+#977
+<voice_type = 4>고작의 고작 <color=FFFF00FF>600<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 푼도
+내려야 낼 수 없는 겁니까!?
+#978
+<voice_type = 4>단, 이번 강의는 지난번보다
+더욱의 더욱 길기 때문에<fb>이러쿵저러쿵과 중략의
+사용 허가를 받고 받겠습니다<fb>에～ 그러면 그럼,
+이러쿵저러쿵…
+#979
+<voice_type = 4>～중략～<fb>～라는 논리와 윤리를 이론으로
+계산의 계산에 계산을 한 결론<fb>그것이…
+#980
+<voice_type = 4>“이 세상은 네모나다”
+입니다입니다!<fb>…어떻습니까!?
+이 그림을 보고 보십시오<fb>왼쪽의 왼쪽이 태양 쨍쨍
+오른쪽의 오른쪽이 달님 휘영청<fb>둘의 거리와 위치 관계는
+언제나의 언제나 똑같습니다입니다<fb>그렇습니다, 하늘의 하늘 위에서
+매달아 놓은 것처럼 말입니다!
+#981
+<voice_type = 4>…어라라?<fb>임금님의 임금님,
+졸리고 졸리신 것 같습니다…<fb>…확실히 확실하게
+아직도 연구는 도중의 도중입니다<fb>그러나의 그러나 하지만 그러나!<fb>뭔가 새로운 새 사실이
+밝고 명백하게 밝혀질 거라고
+생각합니다입니다<fb>저의 앞으로 이다음의 활약을
+기대에 기대하십시오!<fb>이상으로 강의는 끝의 끝입니다
+#982
+<voice_type = 4>오오 임금님의 임금님<fb>강의의 다음을 들으러
+오고 와 주신 겁니까?<fb>그러면 천문대에서 연구 중일 때
+오시러 와 주십시오
+#983
+<voice_type = 4>단
+강의료 “<color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+딱 맞게 딱딱 받겠습니다입니다
+#984
+<call_yn><color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 내시겠습니까?
+#985
+<voice_type = 4>고작의 고작 <color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 푼도
+내려야 낼 수 없는 겁니까!?
+#986
+<voice_type = 4>단, 이번 강의는 지난번보다
+더욱의 더욱의 더～욱 길고<fb>아주 살짝 약간
+금지의 금지어도 섞여 있어서<fb>이러쿵저러쿵, 중략,
+거시기머시기를 사용합니다입니다<fb>에～ 그러면 그럼,
+이러쿵저러쿵…
+#987
+<voice_type = 4>～중략～<fb>거시기머시기<fb>이러쿵저러쿵<fb>거시기머시기 ～중략～<fb>～라는 논리와 윤리를 이론으로
+계산의 계산에 계산을 한 결론<fb>그것이…
+#988
+<voice_type = 4>“이 세상은 네모나고
+하늘 위는 막다른 곳”
+입니다입니다!<fb>이 그림을 보고 보십시오<fb>하늘을 쭉쭉 위로 위로
+오르고 올라갑니다입니다<fb>그러면 주위는 깜깜
+캄～캄해지고…<fb>이윽고 “막다른 곳”입니다입니다!
+그것이 세상의 끝의 끝!
+#989
+<voice_type = 4>그렇다면 세상의 끝의 끝은
+어떻게 되어 있는가…<fb>어쩌면의 어쩌면
+“신님의 세계”가 있다!?<fb>…아쉽고 아쉽게도
+저의 저도 모릅니다입니다<fb>그러나 세계는 망하고 멸망한다!
+그것은 명백하고 명확합니다입니다<fb>하늘을 나는 플라잉 머신을 타고
+세상의 끝의 끝으로 가는 겁니다!<fb>임금님의 임금님,
+이 그림은 드리고 바치겠습니다!<fb>쓸모에 쓸모가 있을지도 모릅니다
+#990
+“가리가리레이의 별 지도”를
+받았습니다!
+신님의 세계? 그런 게 정말 있을까?
+#991
+<voice_type = 4>이상의 이상으로 제 강의는
+끝의 끝의 끝의 끝입니다입니다!<fb>세계를 구하고 구원할 사람은
+임금님의 임금님, 당신뿐입니다!!<fb>
+#992
+<voice_type = 4>오오 임금님의 임금님<fb>강의의 다음의 다음을 들으러
+오고 와 주신 겁니까?<fb>그러면 천문대에서 연구 중일 때
+오시러 와 주십시오
+#993
+<scale=150>왕<waitframe=1>국<waitframe=1> <waitframe=1>서<waitframe=1>쪽<waitframe=1> <waitframe=1>구<waitframe=1>역<waitframe=1>의<waitframe=1> 주<waitframe=1>인
+<scale=200>『<waitframe=1>버<waitframe=1>섯<waitframe=1> <waitframe=1>형<waitframe=1>님<waitframe=1>』
+#994
+<voice_type = 3>이얏호～! 임금님, 해내셨구려～!
+#995
+<voice_type = 3>이로써 저 땅도 우리
+알포코 왕국의 영토가 되옵니다!
+#996
+<voice_type = 3>뭣이 뭣이, 음머음머?
+#997
+<voice_type = 3>흠흠, 그 말이 맞도다 판초야!
+#998
+<voice_type = 3>2, 3일만 지나면 왕국 플랜으로
+개발할 수 있으니 기대되는구려!
+#999
+<scale=150>왕<waitframe=1>국<waitframe=1> <waitframe=1>남<waitframe=1>쪽<waitframe=1> <waitframe=1>구<waitframe=1>역<waitframe=1>의<waitframe=1> 주<waitframe=1>인
+<scale=200>『<waitframe=1>순<waitframe=1>무<waitframe=1>탈<waitframe=1>즈<waitframe=1><waitframe=1>』
+#1000
+<scale=150>왕<waitframe=1>국<waitframe=1> <waitframe=1>남<waitframe=1>서<waitframe=1>쪽<waitframe=1> <waitframe=1>구<waitframe=1>역<waitframe=1>의<waitframe=1> 주<waitframe=1>인
+<scale=200>『콘<waitframe=1><waitframe=1>도<waitframe=1><waitframe=1>쿨<waitframe=1>』
+#1001
+<scale=150>왕<waitframe=1>국<waitframe=1> <waitframe=1>서<waitframe=1>서<waitframe=1>쪽<waitframe=1> <waitframe=1>구<waitframe=1>역<waitframe=1>의<waitframe=1> 주<waitframe=1>인<waitframe=1>
+<scale=200>『<waitframe=1>자<waitframe=1>이<waitframe=1>언<waitframe=1>트<waitframe=1> <waitframe=1>주<waitframe=1>틀<waitframe=1><waitframe=1><waitframe=1>』
+#1002
+<voice_type = 32>～라너오 지까기여
+#1003
+<voice_type = 32>～라져꺼 썩 다겼이 가내
+#1004
+<voice_type = 1>어이어이 <playername=0> 왕<fb>아, 뽀나스 주러 온 거야?
+#1005
+<call_yn>뽀나스를 준다?
+#1006
+<voice_type = 1>말이 좀 통하는구만
+#1007
+<voice_type = 1>그럼 말이지
+<color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 내놔
+#1008
+<call_yn><color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1009
+<voice_type = 1>엥, 진짜 줘?
+<color=FFFF00FF>12000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 불러도 돼?
+#1010
+<call_yn><color=FFFF00FF>12000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1011
+<voice_type = 1>뭐든지 대신인 이 몸한테
+뽀나스를 못 주겠다구?
+#1012
+<voice_type = 1>사람 잘못 봤네
+구두쇠 <playername=0> 왕
+#1013
+<voice_type = 1>어이어이, 고맙다구
+#1014
+<preset=story><speed=4><playername=0> 임금님은
+<color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1015
+<voice_type = 1>하나, 두울, 세엣…
+#1016
+<voice_type = 1>딱 맞네
+#1017
+<voice_type = 1>좋았어
+앞으로도 뭐든지 대신으로서
+팍팍 일해 주겠다구
+#1018
+<voice_type = 1>그럼 이만
+#1019
+<voice_type = 1>쳇, 사람 잘못 봤네
+#1020
+<voice_type = 1>어이어이, 잘 받아 갈게
+#1021
+<preset=story><speed=4><playername=0> 임금님은
+<color=FFFF00FF>12000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1022
+<voice_type = 1>좋았어!
+앞으로도 뭐든지 대신으로서
+팍팍 일해 주겠다구
+#1023
+<voice_type = 1>너, 참 속 좁은
+임금이구나…
+#1024
+<voice_type = 1>뭐, 기대도 안 했지만
+#1025
+<voice_type = 2>안녕, <playername=0> 왕<fb>아, 혹시
+편지 읽고 온 거야?
+#1026
+<call_yn>편지 읽고 온 거야?
+#1027
+<voice_type = 2>그럼 당장
+기록 대신으로서의
+날 평가해 줘
+#1028
+<voice_type = 2>기대할게
+#1029
+<call_select>기록 대신의 평가<answer><color=FFFF00FF>1<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 ><answer><color=FFFF00FF>100<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 ><answer><color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 ><answer><color=FFFF00FF>9999<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+#1030
+<voice_type = 2>잠깐…
+돈이 모자라잖아
+#1031
+<voice_type = 2>뭐…<fb>너무하잖아…
+#1032
+<voice_type = 2>믿을 수가 없어…
+#1033
+<voice_type = 2>…응?
+겨우 이게 다야?
+#1034
+<voice_type = 2>너무해…
+받긴 받겠지만
+#1035
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1036
+<voice_type = 2>흐음～<fb><playername=0> 왕,
+실은 좋은 임금님일지도?
+#1037
+<voice_type = 2>응, 왠지 기분 좋으니까
+역시 돈은 됐어
+#1038
+<voice_type = 2>대신 그 돈, 왕국을 위해
+제대로 써야 해!<fb>그럼 앞으로도 잘 부탁해
+<playername=0> 임금님♪
+#1039
+<voice_type = 2>또 봐
+#1040
+<voice_type = 2>…그러셔
+왠지 실망이야
+#1041
+<voice_type = 1>어이어이, 월급 줘 <color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+#1042
+<call_yn><color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1043
+<voice_type = 1>뭐야 <color=FFFF00FF>1000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없는 거야?
+#1044
+<voice_type = 1>얼른 벌어 오라구
+자, 뛰어!
+#1045
+<voice_type = 1>세상은 말이야
+돈이 전부가 아니라구
+#1046
+<voice_type = 1>뭐, 주는 건 받겠지만
+#1047
+<voice_type = 1>…어이어이, 얼마나
+짠돌이인 거야
+#1048
+<voice_type = 1>그래 가지고는
+아무도 안 따라온다구
+#1049
+<voice_type = 1>어이어이, 월급 줘 <color=FFFF00FF>2000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+#1050
+<call_yn><color=FFFF00FF>2000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1051
+<voice_type = 1>뭐야 <color=FFFF00FF>2000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없는 거야?
+#1052
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>2000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1053
+<voice_type = 1>어이어이, 월급 줘 <color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+#1054
+<call_yn><color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1055
+<voice_type = 1>뭐야 <color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없는 거야?
+#1056
+<voice_type = 1>얼른 벌어 오라구
+#1057
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1058
+<voice_type = 1>세상은 말이야
+돈 따위 없어도
+다 살아진다구
+#1059
+<voice_type = 1>어이어이, 월급 줘 <color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+#1060
+<call_yn><color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 준다?
+#1061
+<voice_type = 1>뭐야 <color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없는 거야?
+#1062
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1063
+<voice_type = 1>세상은 말이야
+돈 따위 없는 게
+더 평화롭지 않아?
+#1064
+<voice_type = 1>그러면 아무도 안 따라온다구
+#1065
+<voice_type = 2>안녕, <playername=0> 왕
+아, 월급 때문에 왔어?
+#1066
+<call_yn>월급 때문에 왔어?
+#1067
+<voice_type = 2>그럼 <color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 받을게
+#1068
+<voice_type = 2>어, <color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없어?
+#1069
+<voice_type = 2>잠깐,
+그 정도로 가난했을 줄이야…<fb>좀 충격인데…
+#1070
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>200<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1071
+<voice_type = 2>응, 확실히 받았어
+고마워<fb>그럼 일 열심히 할게
+#1072
+<voice_type = 2>그러셔…
+#1073
+<voice_type = 2>왠지 실망이야
+#1074
+<voice_type = 2>그럼 <color=FFFF00FF>500<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 받을게
+#1075
+<voice_type = 2>어, <color=FFFF00FF>500<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없어?
+#1076
+<preset=story><speed=4><playername=0> 임금님은 <color=FFFF00FF>500<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+떡하니 내주었답니다<fb><preset=story_end>
+#1077
+<voice_type = 2>안녕, <playername=0> 왕
+아, 월급 때문에 왔어?<fb>항상 고마워
+#1078
+<voice_type = 2>그럼 미안하지만
+<color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 > 받을게<fb>지진 때문에 가구가
+부서졌거든…
+#1079
+<voice_type = 2>어, <color=FFFF00FF>9990<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >도 없어?
+#1080
+<voice_type = 2>뭐,
+조금 큰돈이긴 하지만…<fb>의외로 돈이 없구나…
+#1081
+<voice_type = 2>와아, 고마워
+감사히 받을게♪<fb>그럼 일 열심히 할게!
+#1082
+<voice_type = 2>아, 편지 읽고 왔구나
+땡큐<fb>…빨갛고 징그러운 버섯이야?
+제대로 찾아서 전부 없애 줘
+#1083
+<scale=110>전설의 터줏대감
+<scale=140>『묘지의 소뼈다귀』

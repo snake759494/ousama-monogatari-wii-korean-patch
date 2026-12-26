@@ -1,0 +1,487 @@
+#1363
+준<waitframe=15>비<waitframe=15>이<waitframe=15>～<waitframe=15> …<waitframe=15><scale=120>땅!<scale=100><waitframe=30><fb>
+#1364
+<call_yn>기권할래?
+#1365
+<preset=story><speed=4>
+숲속 운동회 결과 발표<fb>작은 임금님 <playername=0> 님
+아쉽고 분하게도 승리는 놓치고
+토끼 씨가 이겼답니다<fb><preset=story_end>
+#1366
+<preset=story><speed=4>
+작은 임금님 <playername=0> 님
+오늘은 졌어도 내일이 있도다
+한숨 자고 나서 재도전할지어다♪<fb><preset=story_end>
+#1367
+<preset=story><speed=4>
+숲속 운동회 결과 발표<fb>아쉽고 분하게 된 토끼 씨
+<playername=0> 님의 대승리로다<fb><preset=story_end>
+#1368
+<preset=story><speed=4>
+숲속 대운동회
+시작이요 시작～<fb>～달리기 대결～
+<playername=0> 님 VS 새끼 멧돼지 형제
+누가 먼저 결승선에 들어올까요<fb>그러면 제자리에…<fb><preset=story_end>
+#1369
+<preset=story><speed=4>
+숲속 대운동회 결과 발표<fb>작은 임금님 <playername=0> 님
+아쉽고 분하게도 승리는 놓치고
+새끼 멧돼지 형제가 이겼답니다<fb><preset=story_end>
+#1370
+<preset=story><speed=4>
+숲속 대운동회 결과 발표<fb>아쉽고 분하게 된 새끼 멧돼지 형제
+<playername=0> 님의 대승리로다<fb><preset=story_end>
+#1371
+<voice_type = 51><scale=150>꾸왜～～～～～액!!
+#1372
+<call_yn>펭귄 구하기를 포기할래?
+#1373
+동물들은 도망가 버렸다…
+다음엔 3명보다 적은 인원으로 오자
+#1374
+<preset=story><speed=4>
+숲속 왕대운동회
+시작이요 시작～<fb>～달리기 대결～
+<playername=0> 님 VS 숲속 동물 팀
+누가 먼저 결승선에 들어올까요<fb>그러면 제자리에…<fb><preset=story_end>
+#1375
+<preset=story><speed=4>
+숲속 왕대운동회 결과 발표<fb>작은 임금님 <playername=0> 님
+아쉽고 분하게도 승리는 놓치고
+숲속 동물 팀이 이겼답니다<fb><preset=story_end>
+#1376
+<preset=story><speed=4>
+숲속 왕대운동회 결과 발표<fb>아쉽고 분하게 된 숲속 동물 팀
+<playername=0> 님의 대승리로다<fb><preset=story_end>
+#1377
+<scale=110>댄<waitframe=1>서<waitframe=1> <waitframe=1>좀<waitframe=1>비<waitframe=1><waitframe=1><waitframe=1>
+<scale=140>『<waitframe=1>스<waitframe=1>릴<waitframe=1>러<waitframe=1><waitframe=1>』
+#1378
+…제발 부탁이니 성불시켜 줘～～
+#1379
+<scale=110>똑<waitframe=1>똑<waitframe=1>한<waitframe=1> <waitframe=1>오<waitframe=1>니<waitframe=1>?<waitframe=1><waitframe=1>
+<scale=140>『<waitframe=1>인<waitframe=1>텔<waitframe=1>리<waitframe=1> <waitframe=1>오<waitframe=1>니<waitframe=1>와<waitframe=1> <waitframe=1>친<waitframe=1>구<waitframe=1>들<waitframe=1><waitframe=1>』
+#1380
+<voice_type = 32><scale=110>화<waitframe=1>가<waitframe=1> <waitframe=1>난<waitframe=1><waitframe=1>
+<scale=140>『<waitframe=1>오<waitframe=1>거<waitframe=1>가<waitframe=1>오<waitframe=1><waitframe=1><waitframe=1>』
+#1381
+<scale=110>수수<waitframe=1>께끼<waitframe=1> <waitframe=1>물체<waitframe=1>
+<scale=140>『<waitframe=1>비<waitframe=1>행<waitframe=1>접<waitframe=1>시<waitframe=1><waitframe=1>』
+#1382
+<scale=110>알<waitframe=1>포<waitframe=1>코<waitframe=1> <waitframe=1>습<waitframe=1>격<waitframe=1>
+<scale=140>『<waitframe=1>비<waitframe=1>행<waitframe=1>접<waitframe=1>시<waitframe=1><waitframe=1>』
+#1383
+<preset=story><speed=4>UFO는 조사를 마치고
+돌아갔답니다.<fb>퀘스트에 실패했답니다.
+내일 또 만나요.<fb><preset=story_end>
+#1384
+<voice_type = 13>엥… 어, 어라?<fb>아이고～ 안녕하십니까<fb><scale=90>아, 날<scale=80>씨 좋<scale=70>네요～
+#1385
+<voice_type = 13>죄, 죄송합니다!!<fb>그 짓궂은 편지를 쓴
+범인은 저였슴다…<fb>누가 썼는지
+모르실 줄 알았는데…
+#1386
+<voice_type = 13>그냥 잠깐 장난기가 들어서…
+네… 정말 죄송함다<fb>반성하고 있슴다…
+#1387
+<voice_type = 13>…태어나서 죄송합니다!!
+#1388
+<voice_type = 13>두근→→☆
+(어머 어머! 진짜 임금님이다～☆)<fb>아닙니다, 실례했습니다
+신경 쓰지 마십시오
+(가까워! 너무 가까워 코피 나～☆)<fb>네? “특별한 검을 만든
+근육 마초를 찾고 있다?”
+(왔다～～～!!)<fb>저는 전혀 모르는 일입니다만,
+친구에게서 검을 맡아 두었습니다
+(순 거짓말이다 왔다～～～!!)<fb>자, 받아 주십시오
+친구도 분명 기뻐할 겁니다
+(임금님 졸귀! 임금님 졸귀!)<fb>그럼 저는 이만
+(코피 터진다～! 임금님 졸귀!)
+#1389
+<preset=info>토끼 소드를 받았다!
+어쩜 이리 졸귀!<fb><preset=talk_event>
+#1390
+<voice_type = 13>이야, 설마 정말로 임금님이
+저 같은 놈한테 말을 걸어 주실 줄은…<fb>꿈에도 몰랐다고 할까요
+그게, 역시 저희 아랫것들은<fb>신분도 자란 환경도 다르잖아요?
+그래서 가볍게 말을 못 건달까,<fb>뭐 그래도 임금님한테만이 아니라
+평소에도 남들을 배려하려고 하거든요<fb>아마 그런 데서
+저의 이런, 나서지 않는 소극적인<fb>이른바 샤이 보이 같은 언행이나
+몸가짐이 태어나는 거라고 봐요<fb>뭐 그런 셈입니다만, 까놓고 말해
+이야기가 길어지면 왠지 실례잖아요<fb>그래서 슬슬 이야기를 끝낼까
+하는데요, 괜찮으실까요?
+#1391
+<voice_type = 13>그럼 예의 그 건, 부탁드릴게요!<fb>…라고는 해도, 이 “건”은
+볼일이 있다는 뜻의 건이 아니라<fb>전설의 검의 칼, 그 “검”을
+“건”이라고 말한 거라고요!<fb>왠지 예의 그 건이라고 하면
+엄청난 뒷공작이라도 하는 것 같은<fb>그런 인간으로 보이긴 싫잖아요?
+임금님도 입장상 곤란하시잖아요<fb>그래서 일단 간단히 덧붙였습니다<fb>그럼 이야기가 길어지기 전에 이쯤에서
+실례할게요 죄송합니다<fb>그럼,
+예의 그 “검” 소중히 해 주세요!
+#1392
+<voice_type = 14>저예요 저, 저라고요!<fb>그 왜, 전설의 검 편지를 쓴<fb>그쵸! 어디서 어떻게 봐도
+중산층 가정이죠?<fb>오히려 눈에 띄죠!?
+엄청나게 눈에 띄죠!?<fb>이야～ 진짜
+눈에 띌까 봐 조마조마해서요<fb>이런 검, 대대로 물려받지 말걸
+그랬다고 생각했거든요<fb>네, 그럼
+검을 드리겠습니다!<fb>여기요♪
+#1393
+<preset=info>전설의 검을 받았다…!
+이, 이럴 수가 정말로 진짜다!<fb><preset=talk_event>
+#1394
+<voice_type = 18>임금님
+평안하시옵니까<fb>펴펴펴편지를 봐 주셨나유!?
+가… 감사함니댜!<fb>어… 어머나
+기… 긴장해서 혀가 꼬여 부네유
+#1395
+<voice_type = 18>저… 저기 있잖아유<fb>저… 저, 『<string = 0> 군』을
+조… 좋아한대유!
+#1396
+<voice_type = 18>그… 근데,
+부… 부끄러버서 말을 못 해서<fb>마… 마음을 저내 주셨으면 해유!
+#1397
+<voice_type = 18>가… 감사함니댜!
+자… 잘 부턱드려유
+#1398
+<voice_type = 18>히익?
+버… 벌써 전해 주셨나유?
+#1399
+<voice_type = 18>어머나!
+지가 그만 지레짐자글!<fb>에헤… 뭐 이런 느낌으로다가
+…죄송해유
+#1400
+<voice_type = 15>이런 임금님, 무슨 일이십니까?
+#1401
+<voice_type = 15>네!? 『<string = 1> 양』이
+저를요?
+#1402
+<voice_type = 15>꺄꺄～앙!!
+기기… 긴장되기 시작했다～!!
+#1403
+<voice_type = 15>지… 지금부터 그… 그녀에게로
+다… 다녀오겠슴니댜!<fb>크… 큰일이다～ 큰일이댜～<fb>머… 멍하니 있을 때가 아니쥐!
+<string = 2> 야～앙!
+#1404
+<voice_type = 15>아… 암금님!
+가… 감샤함니다유!
+#1405
+<voice_type = 52>드디어 고백할 때가 왔다네～
+이 하얀 캔버스에 대해서라네～<fb>실은 원래…
+이 캔버스는…
+#1406
+<voice_type = 52>임금님 회화전의 금상에
+뽑힌 그림이라네～!!
+#1407
+<voice_type = 52>…하지만 심사회가 끝난 그날 밤
+그림의 알맹이만
+도망쳐 버렸다네～<fb>그래서 이 캔버스는
+새하얗고 허옇다네～
+#1408
+<voice_type = 52><playername=0> 님만 믿는다네～
+도망친 금상 요상이를
+데리고 돌아와 주게나～<fb>조사 결과, 저쪽 언저리
+숲속 깊은 곳에 있다네～<fb>한 방에 해치워서
+잡아 와 주었으면 한다네～
+#1409
+<voice_type = 52>그럼 국내 최초 공개라네～
+명예로운 금상에 뽑힌
+생명력 넘치는 살아 있는 명화～<fb>임금님 회화전 금상
+“무리”
+우에 카즈야 작<fb>레츠 파이트이올시다～
+#1410
+<voice_type = 52>이 녀석들을
+시간 안에 모～두 쓰러뜨리면
+클리어이올시다～
+#1411
+<voice_type = 52>아쉽네. 시간 종료라네～
+#1412
+<call_yn>한 번 더 해 보라네～
+#1413
+<voice_type = 52>아쉽다네～
+또 오시게나～
+<playername=0> 님만 믿는다네～
+#1414
+<voice_type = 52>그럼 재도전이라네～<fb><playername=0> 님만 믿는다네～
+도망친 금상 요상이를
+데리고 돌아와 주게나～
+#1415
+<voice_type = 52>명예로운 금상에 뽑힌
+생명력 넘치는 살아 있는 명화～<fb>임금님 회화전 금상
+“무리”
+우에 카즈야 작<fb>레츠 파이트이올시다～
+#1416
+<voice_type = 52>“무리”를 포획해 줘서
+감사하다네～
+#1417
+<voice_type = 52>No.1 무리
+＜우에 카즈야＞ 화백 작
+#1418
+<voice_type = 52>이제 무사히 그림 속으로
+돌아와 주었다네～
+#1419
+<voice_type = 52>마이 페이버릿한 한 장이라네～
+#1420
+<voice_type = 52>정말로 고맙땡큐라네～
+#1421
+<voice_type = 52>금상 작품이 무사히 공개되어
+한시름 놓았다네～
+#1422
+<voice_type = 52>고맙땡큐라네～
+#1423
+호～홋… 혼자서 오라고
+쓰여 있었을 텐데
+#1424
+혼자가 되거든 다시 오라고…
+#1425
+호～홋… 용케 혼자서 왔구나
+#1426
+임금님이라지만… 깊은 밤 숲속에
+아이 혼자는 위험하단다～…?
+#1427
+…이런 걸 뭐라고 하는지 아니?
+#1428
+자루 안에 든 쥐라고 한다～!!
+#1429
+호～홋… 그렇게 내가 보고 싶었니?
+기쁘기도 해라…
+#1430
+그렇다고 해서…
+#1431
+살살 해 주진 않는다!!
+#1432
+호～홋… 네 힘은 겨우 그 정도니?
+한심한 임금님이구나…
+#1433
+<call_yn>한 번 더 도전하시겠습니까?
+#1434
+…그릇이 큰 남자는 싫지 않단다
+약속대로 자루를 주마
+호～홋홋호～
+#1435
+<preset=info>도구 자루가 커졌다!
+이제 아이템을 10개 들 수 있습니다<fb><preset=talk_event>
+#1436
+호～홋… 질리지도 않고 혼자 왔구나
+#1437
+하지만 역시, 임금님이라지만… 아이
+깊은 밤 숲속에 혼자는 위험하지～…?
+#1438
+두 번째는 괜찮을 줄 알았니?
+#1439
+호홋… 자루에 넣고 두들겨 주마～!!
+#1440
+호～홋… 아무래도 길치인가 보구나…
+#1441
+그쪽으로 가도 괜찮겠니?
+#1442
+<preset=info>도구 자루가 커졌다!
+이제 아이템을 20개 들 수 있습니다<fb><preset=talk_event>
+#1443
+<voice_type = 3>임금님
+잠깐 괜찮으시옵니까?
+#1444
+<voice_type = 3>임금님과 국민의 프렌들리한 관계<fb>거리낌 없이 의견을 말하는 왕국<fb>그것이야말로 우리 알포코 왕국
+최대의 자랑거리이옵니다!
+#1445
+<voice_type = 3>그리하여 가끔 국민을
+불러 모을까 하옵니다<fb>그리고 그들의 의견을
+유연하게 받아들이는 것이로다!
+#1446
+<voice_type = 3>대강 설명해 올릴 터이니
+잠깐 밖으로 나오시옵소서
+#1447
+<voice_type = 3>준비되셨사옵니까?<fb>집합은 이곳에서 하옵니다
+#1448
+<voice_type = 3>의제를 발표하겠사오니
+임금님은 손을 드시면 되옵니다<fb>이른바 다수결이로다!
+#1449
+<voice_type = 3>예를 들면…
+#1450
+<voice_type = 3>오늘의 의제～
+제안자, 황소 기사 하우저<fb>내용은～…
+#1451
+<voice_type = 3>“노인을 더욱 아낄지어다”
+이옵니다!
+#1452
+다수결이 시작됩니다<fb>찬성할 때는 Wii 리모컨을
+네! 하고 세워 주세요
+잠시 세우고 있으면 반응합니다
+#1453
+<voice_type = 3>황소 기사 하우저의
+“노인을 더욱 아낄지어다”<fb>찬성하는 자는 거수!
+자, 드시옵소서
+#1454
+<voice_type = 3>이건 연습이옵니다만?
+임금님, 손을 드시옵소서<fb>…설마 마음속 깊이
+반대하시는 건 아니겠지요!?
+#1455
+<voice_type = 3>오오, 역시 임금님!
+#1456
+<voice_type = 3>장하시옵니다
+본보기 같은 거수로구려!<fb>그래야 <playername=0> 임금님이지요
+#1457
+<voice_type = 3>이제 안심하고
+앞으로의 다수결에
+임할 수 있겠구려!<fb>앞으로도
+잘 부탁드리옵니다
+#1458
+<voice_type = 3>다수결을 시작하옵니다!<fb>임금님, 출석하시옵소서
+#1459
+<voice_type = 3><call_yn>다수결에 참가한다?
+#1460
+<voice_type = 3>…이리도 매정하실 수가<fb>으～음
+어쩔 수 없구려
+#1461
+국민들 사이에서 임금님의 인기가
+쪼끔 Down됐습니다
+#1462
+<voice_type = 3>오늘의 의제, 첫 번째는～…
+#1463
+<voice_type = 3>…이상인 듯하구려?
+#1464
+<voice_type = 3>찬성은 2명
+반대는 잔뜩<fb>따라서 “부결”이로다!
+#1465
+<voice_type = 3>찬성은 1명
+반대는 잔뜩<fb>따라서 “부결”이로다!
+#1466
+<voice_type = 3>이건 명백하옵니다
+#1467
+<voice_type = 3>“부결”이로다!
+#1468
+<voice_type = 3>흠, 몇 명쯤
+손을 들고 있사오나…
+#1469
+<voice_type = 3>“부결”이로다
+#1470
+<voice_type = 3>오옷
+이거 막상막하로구려<fb>하나, 두울, 세엣…
+#1471
+<voice_type = 3>흠… 겨우 몇 명 차이로
+“부결”인 듯하옵니다!
+#1472
+<voice_type = 3>흠… 겨우 몇 명 차이로
+“가결”인 듯하옵니다!
+#1473
+<voice_type = 3>오, 거의 다 찬성인 듯하구려
+#1474
+<voice_type = 3>“가결”이옵니다!
+#1475
+<voice_type = 3>“가결”이로다!
+#1476
+국민들 사이에서 임금님의 인기가
+아주 살짝 Up됐습니다!
+#1477
+국민들 사이에서 임금님의 인기가
+쪼끔 Down됐습니다
+#1478
+…그러면 이어서
+#1479
+이상으로 다수결을 마칩니다<fb>모두들 해산～!
+#1480
+<voice_type = 3>이상인 듯하구려?
+#1481
+<voice_type = 3>오옷
+이거 막상막하로구려
+#1482
+<voice_type = 3>흠… 아슬아슬하게
+“가결”인 듯하옵니다!
+#1483
+<voice_type = 3>국민들 사이에서 임금님의 인기가
+아주 살짝 Up됐사옵니다!
+#1484
+<voice_type = 3>국민들 사이에서 임금님의 인기가
+쪼끔 Down됐사옵니다
+#1485
+<voice_type = 3>에～, 이어서～…
+#1486
+<voice_type = 3>이상으로 다수결을 마치겠소<fb>모두들 해산～!
+#1487
+<voice_type = 3>제안자
+천문학자 가리가리레이 씨<fb>그럼 말씀하시오
+#1488
+<voice_type = 4>국민 평민 여러분의 여러분～!<fb>큰일의 큰일이
+밝고 밝혀졌습니다입니다!<fb>계산의 계산에 계산을 거듭한 결과…<fb>“세계는 멸망한다”일지도
+모르고 모릅니다입니다!
+#1489
+<voice_type = 3>…그런 말도 안 되는!
+#1490
+<voice_type = 4>정말로 정말입니다입니다!
+#1491
+<voice_type = 4>하지만 분명
+만약의 만약에 어쩌면<fb>굉장히 굉장한 발명이
+떠오를지도 모릅니다입니다!
+#1492
+<voice_type = 4>그러니 저에게 개발 자금
+“<color=FFFF00FF>10<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >×<color=FFFF00FF>10<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+주십시오!
+#1493
+<voice_type = 3>…하여, 가리가리레이 씨에게
+“<color=FFFF00FF>10<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >×<color=FFFF00FF>10<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+자금을 원조한다<fb>찬성하는 자는
+손을 드시옵소서!
+#1494
+<voice_type = 4>크윽…
+비정의 비정하게 아쉽습니다입니다<fb>그래도 꺾여도 꺾이지 않습니다
+다음의 다음에 다시 오겠습니다!
+#1495
+<voice_type = 3>제안자
+종교가 코츠톤 씨<fb>그럼 말씀하시오
+#1496
+<voice_type = 5>오우 여러분, 라～멘<fb>단도직뉴우로 말합니다～<fb>“세계는 멸망한다”일지도
+모릅니다～!
+#1497
+<voice_type = 5>오우
+가엾은 어린양들…<fb>하지만 정말입니다～
+라～멘…
+#1498
+<voice_type = 5>우리가 살아날 길
+그것은…<fb>“순금 신님상 건립”
+입니다～!
+#1499
+<voice_type = 5>그러니 건립 자금
+“<color=FFFF00FF>10000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+주십시오～
+#1500
+<voice_type = 3>뭐뭐뭐…<fb>…하여, 코츠톤 씨에게
+“<color=FFFF00FF>10000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+자금을 원조한다<fb>찬성하는 자는
+손을 드시옵소서!
+#1501
+<voice_type = 5>이이…
+이 무슨 라～멘!<fb>믿을 수 없습니다～!!<fb>…여러분
+안녕히 라～멘
+#1502
+<voice_type = 3>제안자
+알포코 노인회 대표<fb>그럼 말씀하시오
+#1503
+임금님은 우리를
+아껴 줘야 마땅하네!
+#1504
+<voice_type = 3>…?
+그게 무슨 말씀이시오
+#1505
+자네도
+노인이면 알 게 아닌가?
+#1506
+아무리 봐도
+과로일세!<fb>여행을 가고 싶네!
+차를 홀짝이고 싶네!
+#1507
+그러니 우리에게 노인 수당
+“<color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+줘야 마땅하네
+#1508
+<voice_type = 3>…하여, 노인회에
+“<color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >”
+찬성하는 자는
+손을 드시옵소서!
+#1509
+이제 우리도
+허슬할 수 있겠구먼<fb>홀홀홀
+#1510
+<color=FFFF00FF>5000<color=FFFFFFFF><color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 >
+왕국의 자금이 줄었습니다
+#1511
+…너무한 임금님일세<fb>훌쩍훌쩍훌쩍
+흑흑 흑이로세…

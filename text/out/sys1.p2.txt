@@ -1,0 +1,626 @@
+#5049
+<align= left><voice_type = 30>  산 것은 반드시 죽는가…?
+      ○나 ×로 답하십시오.<voice_type = off >
+#5050
+<align= left><voice_type = 30>  사람은 왜 싸우고 죽이는가…?
+      빨간 대포를 부수십시오.<voice_type = off >
+#5051
+<align= left><voice_type = 30>  더 컸던 것은 어느 쪽인가…?
+      상자를 부숴 답하십시오.<voice_type = off >
+#5052
+<align= left><voice_type = 30>  OPQRSTUVW□YZ…?
+      □에 들어갈 것을 찾으십시오.<voice_type = off >
+#5053
+<align= left><voice_type = 30>  파랑이 가리키는 곳에 무엇이…?
+      그 끝의 것을 부수십시오.<voice_type = off >
+#5054
+<align= left><voice_type = 30>  ?…나있 에디어 는표살화 간빨
+      .오시십수부 서아찾<voice_type = off >
+#5055
+<align= left><voice_type = 30>  뭔가 튀어나오는 무서운 것…?
+      파란색 쪽을 부수십시오.<voice_type = off >
+#5056
+<align= left><voice_type = 30>  빨강이라니 새빨간 거짓말…?
+      정답 상자를 부수십시오.<voice_type = off >
+#5057
+<align= left><voice_type = 30>  달걀이 먼저냐 닭이 먼저냐…?
+      정답은 답하지 마십시오.<voice_type = off >
+#5058
+<align= left><voice_type = 30>  정열의 색이 그 길잡이…?
+      정답을 찾으십시오.<voice_type = off >
+#5059
+<align= left><voice_type = 30>  ×의 반대 반대의 반대 반대는…?
+      그 반대를 답하십시오.<voice_type = off >
+#5060
+<align= left><voice_type = 30>  A는 빨강. B는 파랑. 정답 구멍은…?
+      정답은 당신의 집게손가락.<voice_type = off >
+#5061
+<align= left><voice_type = 30>  문제는 그대에게 있었는가…?
+      그대가 그대를 노리십시오.<voice_type = off >
+#5062
+<align= left><voice_type = 30>  고민할 것인가 말 것인가…?
+      고민하는 자 주위를 빙글빙글 도십시오.<voice_type = off >
+#5063
+<voice_type = 30>정답이옵니다.<voice_type = off >
+#5064
+<align= left><voice_type = 30>아쉽습니다…
+<align= center>하늘꼬꼬이옵니다.<voice_type = off >
+#5065
+<align= left><voice_type = 30>  아쉽습니다…
+<align= center>꼬꼬 꼬꼬 하늘꼬꼬
+<align= right>이옵니다.<voice_type = off >
+#5066
+<align= left><voice_type = 30>  아쉽습니다…
+<align= center>이제 이제 그만꼬꼬 하늘꼬꼬
+<align= right>이옵니다.<voice_type = off >
+#5067
+<align= left><voice_type = 30>  아쉽습니다…
+<align= center>이제 이번엔 꼬꼬 오케이
+<align= right>이옵니다.<voice_type = off >
+#5068
+<align= left><voice_type = 30>  아쉽습니다…
+<align= center>이제 이번엔 꼬꼬 오케이입니다.<voice_type = off >
+#5069
+<align= left><voice_type = 30>  아쉽습니다…
+<align= center>당신은 실격으로 오케이<voice_type = off >
+<align= right>이옵니다.<voice_type = off >
+#5070
+<align= center><voice_type = 30>훌륭했꼬꼬이옵니다.<voice_type = off >
+#5071
+<align= left><voice_type = 30>문제는 모두 10문제입니다.
+<align= left>제한 시간 안에 답하십시오….<voice_type = off >
+#5072
+×이 메시지는 삭제.
+#5073
+<align= center><voice_type = 30>그럼 <number = 1>번째 문제입니다.<voice_type = off >
+#5074
+<align= center><voice_type = 30>다음 문제입니다….<voice_type = off >
+#5075
+<align= center><voice_type = 30>그럼 마지막 문제입니다.<voice_type = off >
+#5076
+<align= center><voice_type = 30>왕국 퀴즈 대결～!
+<align= center>당신은 질 것인가? 이길 것인가?<voice_type = off>
+#5077
+<align= center><voice_type = 30><number = 1>번 문제 수수께끼입니다<voice_type = off >
+#5078
+<align= center><voice_type = 30><number = 1>번 문제 진짜 찾기입니다<voice_type = off >
+#5079
+<align= center><voice_type = 30><number = 1>번 문제 실루엣 퀴즈입니다
+이쪽을 봐 주십시오<voice_type = off >
+#5080
+<align= center><voice_type = 13><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5081
+<align= center><voice_type = 14><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5082
+<align= center><voice_type = 16><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5083
+<align= center><voice_type = 17><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5084
+<align= center><voice_type = 18><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5085
+<align= center><voice_type = 21><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5086
+<align= center><voice_type = 20><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5087
+<align= center><voice_type = 19><voice = 会話01 ><number = 1>번 문제 괴상한 목소리 퀴즈<voice = off ><voice_type = off >
+#5088
+<align= center><voice_type = 30><number = 1>번 문제 초 전주 퀴즈입니다
+갑작스럽지만 이 곡을 들으십시오<voice_type = off >
+#5089
+<align= center><voice_type = 30>그럼 마지막 문제입니다<voice_type = off >
+#5090
+<align= center><voice_type = 30>그것이 문제로다<voice_type = off >
+#5091
+<align= center><voice_type = 13><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5092
+<align= center><voice_type = 14><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5093
+<align= center><voice_type = 16><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5094
+<align= center><voice_type = 17><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5095
+<align= center><voice_type = 18><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5096
+<align= center><voice_type = 21><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5097
+<align= center><voice_type = 20><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5098
+<align= center><voice_type = 19><voice = 会話01 >그것이 문제로다<voice = off ><voice_type = off >
+#5099
+<align= center><voice_type = 58>결국은 그놈이 문제로다<voice_type = off >
+#5100
+<align= center><voice_type = 30>아우<voice_type = off>
+#5101
+<align= center><voice_type = 30>아와와와와<voice_type = off>
+#5102
+<align= center><voice_type = 30>그렇습니다, 문제는 저입니다<voice_type = off>
+#5103
+<align= center><voice_type = 30>희면 더럽고～ 검으면 곱다～
+<align= center>과연 그것은 무엇인가?<voice_type = off >
+#5104
+<align= center><voice_type = 30>주정뱅이 나라의 전 임금님,
+<align= center>진짜는 어느 독일 놈이초프?<voice_type = off >
+#5105
+<align= center><voice_type = 30>이 그림자는 과연 무엇인가?<voice_type = off >
+#5106
+<align= center><voice_type = 30>풀을 먹으면 커지고～
+<align= center>물을 마시면 작아진다～
+<align= center>과연 그것은 무엇인가?<voice_type = off >
+#5107
+<align= center><voice_type = 30>진짜 의견함은 어느 것인가～?
+<align= center>그럼 어서 의견을 말씀해 주십시오…<voice_type = off >
+#5108
+<align= center><voice_type = 13><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5109
+<align= center><voice_type = 14><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5110
+<align= center><voice_type = 16><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5111
+<align= center><voice_type = 17><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5112
+<align= center><voice_type = 18><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5113
+<align= center><voice_type = 21><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5114
+<align= center><voice_type = 20><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5115
+<align= center><voice_type = 19><voice = 会話01 >이 목소리를 기억해 두세요～
+<align= center>나는 과연 누구일까～요?<voice = off ><voice_type = off >
+#5116
+<align= center><voice_type = 30>멈춰 서 있어도～ 나아가는 것～
+<align= center>과연 그것은 무엇인가?<voice_type = off >
+#5117
+<align= center><voice_type = 30>이 곡을 어디서 들었는가!?<voice_type = off >
+#5118
+<align= center><voice_type = 30>이 중 누군가가 이 나라의 큰 문제…!?
+<align= center>과연 그것은 누구인가?<voice_type = off >
+#5119
+<voice_type = 28>여어, 이 몸이 도브로크
+아, 얼쑤, 안 추면 손해라네
+건배～<voice_type = off>
+#5120
+<voice_type = 28>여어, 이 몸이 도브로크
+술은 마셔도 먹히진 마라～
+건배～<voice_type = off>
+#5121
+<voice_type = 28>여어, 이 몸이 도브로크
+거기 당신, 잘 지내시초프?
+건배～<voice_type = off>
+#5122
+<voice_type = 28>여어, 이 몸이 도브로크
+오늘도 홀로 알몸 술～
+건배～<voice_type = off>
+#5123
+<voice_type = 28>여어, 이 몸이 도브로크
+오늘도 홀로 알몸 술～
+피버 피버<voice_type = off>
+#5124
+<voice_type = 28>여어, 이 몸이 도브로크
+달걀로 춤추면 랄랄라～
+건배～<voice_type = off>
+#5125
+<voice_type = 13><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+성실한 농부<voice = off ><voice_type = off>
+#5126
+<voice_type = 14><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+말단 병사<voice = off ><voice_type = off>
+#5127
+<voice_type = 16><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+애니멀 헌터<voice = off ><voice_type = off>
+#5128
+<voice_type = 17><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+태평한 어른<voice = off ><voice_type = off>
+#5129
+<voice_type = 18><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+괴력의 나무꾼<voice = off ><voice_type = off>
+#5130
+<voice_type = 21><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+정예 병사<voice = off ><voice_type = off>
+#5131
+<voice_type = 20><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+미식가 요리사<voice = off ><voice_type = off>
+#5132
+<voice_type = 19><voice = 会話01 >아뇨 아뇨, 저는 아닙니다
+저는 그저
+기가 목수<voice = off ><voice_type = off>
+#5133
+<voice_type = 17>일할 것인가, 말 것인가?
+그것이 문제로다<voice_type = off>
+#5134
+<voice_type = 1>세상은 결국 돈이라구～
+동정은 됐으니 돈을 줘
+그것이 문제로다<voice_type = off>
+#5135
+<voice_type = 3>진정한 임금님은 과연
+<playername=0>인가 아닌가?
+그것이 문제로다.<voice_type = off>
+#5136
+<voice_type = 5>코츠톤교에 입교하십시오～
+그것이 문제입니다～<voice_type = off>
+#5137
+<voice_type = 28>술꾼이 뭐가 나빠?
+그것이 문제인가?<voice_type = off>
+#5138
+<voice_type = 10>식량 문제가 심각해용
+오늘 밤 야식 메뉴
+그것이 문제다용<voice_type = off>
+#5139
+<voice_type = 6>다들 왜 싸우는 거죠?
+사이좋게 지내요♪
+그것이 문제랍니다♪<voice_type = off>
+#5140
+<voice_type = 4>세계는 멸망하는가 마는가?
+그것이 문제입니다입니다<voice_type = off>
+#5141
+<voice_type = 31><voice = 個性3>목숨을 건졌군…  잘 있어라<voice = off><voice_type = off>
+#5142
+<voice_type = 31><voice = 個性3>이번엔… 봐주도록 하지<voice = off><voice_type = off>
+#5143
+<voice_type = 31><voice = 個性3>다음 회를 기대하시라…<voice = off><voice_type = off>
+#5144
+프랑스
+#5145
+이탈리아
+#5146
+브라질
+#5147
+미국
+#5148
+그린란드
+#5149
+이집트
+#5150
+스페인
+#5151
+칠레
+#5152
+이스터섬
+#5153
+가나
+#5154
+한국
+#5155
+일본
+#5156
+중국
+#5157
+러시아
+#5158
+인도
+#5159
+호주
+#5160
+영국
+#5161
+독일
+#5162
+중앙아프리카
+#5163
+남아프리카
+#5164
+캐나다
+#5165
+멕시코
+#5166
+예
+#5167
+아니요
+#5168
+예          아니요
+#5169
+오른쪽
+#5170
+왼쪽
+#5171
+왕님이야기 디스크를 넣어 주십시오.
+#5172
+디스크를 읽을 수 없습니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5173
+오류가 발생했습니다.
+꺼내기 버튼을 눌러 디스크를 꺼낸 다음
+본체의 전원을 끄고
+본체 사용설명서의 지시에 따라 주십시오.
+#5174
+Wii 리모컨에
+눈차크를 연결해 주십시오.
+#5175
+눈차크가 필요합니다.
+#5176
+건전지가 얼마 없습니다.
+#5177
+Wii 리모컨의 통신이 끊겼습니다.
+#5178
+저장합니다.
+전원 버튼(및 리셋 버튼)을
+만지지 마십시오.
+#5179
+Wii 본체 저장 메모리의 용량이 부족합니다.
+Wii 메뉴의 데이터 관리 화면에서
+데이터를 SD 카드로 옮기거나
+데이터를 지워 <number = 0>블록의
+빈 블록을 확보해 주십시오.
+#5180
+Wii 본체 저장 메모리의 빈 파일 수가 부족합니다.
+Wii 메뉴의 데이터 관리 화면에서
+데이터를 SD 카드로 옮기거나
+데이터를 지워 주십시오.
+#5181
+Wii 본체 저장 메모리의 빈 용량이 이상합니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5182
+Wii 본체 저장 메모리의 빈 파일 수가 이상합니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5183
+데이터가 손상되어
+이 파일은 사용할 수 없습니다.
+#5184
+Wii 본체 저장 메모리가 손상되었습니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5185
+저장 중입니다. 전원 버튼(및 리셋 버튼)을 만지지 마십시오.
+#5186
+Wii 본체 저장 메모리의 내용은
+Wii 본체의 저장 데이터 화면에서 정리하십시오.
+#5187
+Wii 본체 저장 메모리에
+쓰거나 읽을 수 없었습니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5188
+Wii 본체 저장 메모리에
+쓰거나 읽는 중에 오류가 발생했습니다.
+자세한 내용은 Wii 본체 사용설명서를 보십시오.
+#5189
+Wii 본체 메모리를 확인 중입니다…
+#5190
+이 파일을 삭제할까요?
+#5191
+손상된 파일을 삭제했습니다.
+#5192
+<preset = system >Wii 본체 저장 메모리의 용량이 부족합니다.
+저장 데이터 화면에서 파일을 SD 카드로 옮기
+거나 파일을 지워 XXXX블록의 빈 블록을
+확보해 주십시오.
+#5193
+<preset = system >Wii 본체 저장 메모리의 빈 파일 수가 부족
+합니다. 저장 데이터 화면에서 파일을 SD
+카드로 옮기거나 파일을 지워 주십시오.
+#5194
+<preset = system >이 애플리케이션의 저장 파일을 만들어도
+괜찮으시겠습니까?
+#5195
+이대로 시작하면 저장할 수 없습니다.
+괜찮으시겠습니까?
+#5196
+<preset = system >파일을 만들고 있습니다…
+#5197
+<voice_type = 1>어이어이, 내가 소문의
+뭐든지 대신 리암 님이라구!<fb>뭐 볼일 있어?<voice_type = off ><fb>
+#5198
+<voice_type = 2>네네～, 기록 대신 베르데로서는
+꼬박꼬박 저장하는 걸 추천하는데?<fb>볼일 있어?<voice_type = off ><fb>
+#5199
+<voice_type = 3>이 몸은 황소 기사 하우저!
+참된 왕을 찾아 어언 34년.<fb>무슨 일이시옵니까?<voice_type = off ><fb>
+#5200
+<voice_type = 4>저의 저는 천문학자 가리가리레이.
+당신은 임금님의 임금님?<fb>제게 볼일의 볼일이라도?<voice_type = off ><fb>
+#5201
+<voice_type = 5>오우! 미～의 이름은 코츠톤.
+신을 믿으십시오～. 라～멘.<fb>무슨 일입니까～?<voice_type = off ><fb>
+#5202
+<voice_type = 6>제 이름은 애프리콧.
+구해 주셔서 고마워요♪<fb>도와드릴까요?<voice_type = off ><fb>
+#5203
+<voice_type = 7>내 이름은 부케다.
+사적 법칙 X=πr(Y+Z)√2/Sk로 계산.<fb>뭐지?<voice_type = off ><fb>
+#5204
+<voice_type = 8>나는～ 코코모 파인인 거나!
+잘 부탁하는 거나～, 임금님♪<fb>볼일 있는 거나～?<voice_type = off ><fb>
+#5205
+<voice_type = 9>나는… 시즈카.
+여기는… 어머니 별.<fb>무슨… 일?<voice_type = off ><fb>
+#5206
+<voice_type = 10>나는 스푸모니다용.
+임금님, 요즘 기운 없어 보여용?<fb>뭐 도와줄까용?<voice_type = off ><fb>
+#5207
+<voice_type = 11>붕붕☆ 나, 마텔!
+이짜나 이짜나, 공주땀이야!<fb>머야 머야?<voice_type = off ><fb>
+#5208
+<voice_type = 12>내 이름은 페르네란다.
+다정하게 해・줄・게♪<fb>무슨 일이니?<voice_type = off ><fb>
+#5209
+<voice_type = 13>안녕하심까. 남자01임다.
+어디에나 있는 남자임다.<fb>볼일 있슴까?<voice_type = off ><fb>
+#5210
+<voice_type = 14>안녕하세요. 남자02입니다.
+뭘 해도 No.2입니다.<fb>무슨 일이죠?<voice_type = off ><fb>
+#5211
+<voice_type = 15>좋은 아침. 남자03이야.
+오늘도 날씨가 좋네.<fb>무슨 일일까?<voice_type = off ><fb>
+#5212
+<voice_type = 16>여어. 남자04다.
+뭐 좋은 일 없으려나.<fb>볼일이 있댔나?<voice_type = off ><fb>
+#5213
+<voice_type = 17>안녕. 남자05야.
+누나, 나랑 차 한잔 안 할래?<fb>안 돼?<voice_type = off ><fb>
+#5214
+<voice_type = 18>어머, 여자01인데요.
+어디서 뵌 적 있나요?<fb>잘못 봤나?<voice_type = off ><fb>
+#5215
+<voice_type = 19>안녕하세요, 여자02예요.
+뭘 해도 No.2예요.<fb>그래서 뭐죠?<voice_type = off ><fb>
+#5216
+<voice_type = 20>안녕하세요, 여자03이에요.
+오늘도 달이 예쁘네요.<fb>…듣고 있어요?<voice_type = off ><fb>
+#5217
+<voice_type = 21>좋은 아침! 여자04야.
+일찍 일어나면 이득이야!<fb>뭐였더라?<voice_type = off ><fb>
+#5218
+<voice_type = 22>음～, 여자05라우.
+아마 그랬던 것 같은데 말이우.<fb>그렇지?<voice_type = off ><fb>
+#5219
+<voice_type = 23>…고민의 나라 오믈렛 병사입니다.
+뭘 고민해야 할지 고민입니다.<fb>뭐가 좋을까요?<voice_type = off ><fb>
+#5220
+<voice_type = 24>여러분 안녕하세요. 현장의 TV런치병입니다.
+이곳엔 아무것도 없습니다. 이상입니다.<fb>들리십니까?<voice_type = off ><fb>
+#5221
+<voice_type = 25>야호～. 까치발 나라 소바주 병사니라.
+다들 까치발 하고 있느냐～?<fb>안 하느냐?<voice_type = off ><fb>
+#5222
+<voice_type = 26>안녕하세요. 나는, 공작 인간.
+오늘 밤이, 고비다. 고비다.<fb>고비, 인가?<voice_type = off ><fb>
+#5223
+<voice_type = 27>나 오니킹.
+너히들 바보. 시러.<fb>불만 이써?<voice_type = off ><fb>
+#5224
+<voice_type = 28>딸꾹, 이 몸이 도브로크.
+그럼 다 같이, 건～배!<fb>어라라?<voice_type = off ><fb>
+#5225
+<voice_type = 29>봉주～르. 짐은 시시카바부.
+돼지고기 국물을 실 부 플레.<fb>메르시～?<voice_type = off ><fb>
+#5226
+<voice_type = 29>…내 이름은 오믈렛.
+애초에 고민하는 체질이 고민거리다.<fb>아니 그런가?<voice_type = off ><fb>
+#5227
+<voice_type = 30>여러분 안녕하십니까. TV런치입니다.
+오늘 밤도 신비한 세계로 안내하죠….<fb>함께하시겠습니까?<voice_type = off ><fb>
+#5228
+<voice_type = 31>효～효효, 이 몸이 롱소바주니라～.
+소년 소녀여, 까치발을 하렷다～.<fb>하고 있느냐～?<voice_type = off ><fb>
+#5229
+아래는 디버그・확인용.
+본 출력만 할 때는 삭제한다
+#5230
+<voice_type = 53><voice_pitch = 100>가나다라마바사아자차카타파하가나다라
+거너더러머버서어저처커터퍼허거너더러
+고노도로모보소오조초코토포호고노도로<fb><voice_type = 53><voice_pitch = 100>거너더러머버서어저처커터퍼허거너더러머버
+가나다라마바사아자차카타파하가나다라마바
+고노도로모보소오조초코토포호고노<fb><voice_type = 53><voice_pitch = 100>구누두루무부수우주추쿠투푸후구누두루
+그느드르므브스으즈츠크트프흐그느드르므
+기니디리미비시이지치키티<fb><voice_type = 53><voice_pitch = 100>고노도로모보소오조초코토포호고노도로<fb>가나다라마바사아자차카타파하
+거너더러머버서어저처커터퍼허거너더러머버서어
+<voice_type = off ><fb>
+#5231
+이모션 테스트입니다.
+<emotion = 0>0A버튼을 눌러 줘<waitkey>
+<emotion = 1>1A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 2>2A버튼을 눌러 줘<waitkey>
+<emotion = 3>3A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 4>4A버튼을 눌러 줘<waitkey>
+<emotion = 5>5A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 6>6A버튼을 눌러 줘<waitkey>
+<emotion = 7>7A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 8>8A버튼을 눌러 줘<waitkey>
+<emotion = 9>9A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 10>10A버튼을 눌러 줘<waitkey>
+<emotion = 11>11A버튼을 눌러 줘<fb>이모션 테스트입니다.
+<emotion = 12>12A버튼을 눌러 줘<waitkey>
+<emotion = 13>13A버튼을 눌러 줘
+#5232
+이름=<playername = 0><fb>성=<playername = 1><fb>현재 별명=<playername = 2><fb>이전 별명=<playername = 3><fb><scale=120>알포코성
+<scale=100><playername=0> 임금님의 성<fb>
+#5233
+festname=축제 이름[<game_string =  0>]
+enemyking=공략하지 않은 남은 임금님 수[<game_string =  1>]
+wifenum=얻은 공주 수[<game_string =  2>]<fb>pict=임금님 회화 획득 수[<game_string =  3>]
+pictnokori=임금님 회화 남은 수[<game_string =  4>]<fb>album=애프리콧 명소 사진 획득 수[<game_string =  5>]
+albumnokori=애프리콧 명소 사진 남은 수[<game_string =  6>]<fb>mons=부케 몬스터 도감 획득 수[<game_string =  7>]
+monsnokori=부케 몬스터 도감 남은 수[<game_string =  8>]<fb>uta=코코모 콧노래 도감 획득 수[<game_string =  9>]
+utanokori=코코모 콧노래 도감 남은 수[<game_string = 10>]<fb>food=스푸모니 음식 도감 획득 수[<game_string = 11>]
+foodnokori=스푸모니 음식 도감 남은 수[<game_string = 12>]<fb>isi=페르네 보석 도감 획득 수[<game_string = 13>]
+isinokori=페르네 보석 도감 남은 수[<game_string = 14>]<fb>
+#5234
+세 줄
+세 줄
+세 줄<fb>세 줄
+세 줄
+세 줄<fb>두 줄
+두 줄<fb>세 줄
+세 줄
+세 줄<fb>세 줄
+세 줄
+세 줄<fb>
+#5235
+<call_yn><playername = 0>이름만 한 줄입니다
+#5236
+<call_select><playername = 1>질문입니다<answer>답<answer>가나다라마바사아자차<answer>가나다라마<answer>답4<answer>123456789012<answer>666666666666<answer>답7<answer>답8
+#5237
+<call_select><playername = 1>아바바바 질문입니다<answer>답1<answer>답2<answer>답3
+#5238
+<preset = system >임금님? 리암의 부하가 됐습니다!<fb><preset = talk_event >테스트<fb>
+#5239
+<voice_type = 31>콧노래를 부릅니다<fb><voice = 無音><playbgm = "SONG_016">♪♪♪<waitframe = 300><stopbgm = 10><waitframe = 20><voice = off><fb>끝<fb><voice = 無音><soundeffect="SE_GRE_001">!!!<voice = off><fb><voice = 無音>‘아이템’을 손에 넣었다<add_item=2200 ><soundeffect = "SE_SYS035" ><voice = off><fb>
+#5240
+이것은 <string = 0><fb>이것은 <string = 1><fb>이것은 <string = 2><fb>
+#5241
+특수 글자 테스트입니다<fb><icon = 職業_子供 >직업_아이
+<icon = 職業_大人 >직업_어른
+<icon = 職業_したっぱ兵士 >직업_말단 병사<fb><icon = 職業_上等兵 >직업_정예 병사
+<icon = 職業_親衛隊 >직업_친위대
+<icon = 職業_魔法使い >직업_마법사<fb><icon = 職業_農家 >직업_농부
+<icon = 職業_狩人 >직업_사냥꾼
+<icon = 職業_木こり >직업_나무꾼<fb><icon = 職業_鉱夫 >직업_광부
+<icon = 職業_コック >직업_요리사
+<icon = 職業_商人 >직업_상인<fb><icon = 職業_大工 >직업_목수
+<icon = 職業_メガ大工 >직업_메가 목수
+<icon = 職業_ギガ大工 >직업_기가 목수<fb><icon = 職業_医者 >직업_의사
+<icon = 職業_オムレット兵 >직업_오믈렛 병사<fb><icon = アイテム_戦利品 >아이템_전리품
+<icon = アイテム_装備品 >아이템_장비품
+<icon = アイテム_つえ >아이템_지팡이<fb><icon = インフォ_Lvアップ >정보_Lv 업
+<icon = インフォ_注意 >정보_주의<fb><icon = インフォ_重要 >정보_중요
+<icon = インフォ_？ >정보_?<fb><icon = おかね_000 >돈_000<fb>
+#5242
+10<color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = おかね_000 ><fb>20<color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = money_000 ><fb>10<color=FFFF00FF >,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = おかね_000B ><fb>20,<scale=80 >000<scale=100 ><icon = money_000b ><fb>
+#5243
+<preset = story >해설 테스트입니다!<fb>이것은
+해설 테스트입니다!
+해설 테스트입니다! 해설 테스트입니다!
+해설 테스트입니다!
+해설 테스트입니다! 해설!
+1셀째 끝<fb>
+#5244
+<preset = story >해설・테스트・입니다
+해설 테스트입니다
+TOGAKINOTESUTODESU
+togakinotesutodesu<fb>해설 테스트
+
+
+
+2셀째 끝<fb><preset = story_end >
+#5245
+특수 글자
+<icon = ボタン_Ａ ><icon = ボタン_Ｂ ><icon = ボタン_Ｃ ><icon = ボタン_Ｚ ><icon = ボタン_＋ ><icon = ボタン_－ ><icon = ボタン_１ ><icon = ボタン_２ ><fb><icon = ト音記号 ><icon = 音符_1 ><icon = 音符_2 ><icon = 音符_3 ><icon = 音符_4 ><icon = インフォ_親衛隊大 ><icon = インフォ_姫大 ><fb><icon = ボタン_２L ><fb>
+#5246
+인구      : <number=population >명
+자금      : <number=capital ><fb>편지      : <number=letter >통
+편지(안 읽음): <number=letter_read >통
+편지(읽음): <number=letter_new >통<fb>인기도    : <number=popularity >
+영토      : <number=development ><fb>
+#5247
+<buy_yn>이번에 소개할 상품은 <buy_item=2139>
+특별 가격 <color=FFFF00FF ><buy_money=321>,<scale=80 >000<scale=100 ><color=FFFFFFFF ><icon = おかね_000 >에 드립니다
+<buy_reply>구매해 주셔서 감사합니다!
+<buy_reply>매번 고맙습니다!
+<buy_reply>고맙릴라!
+<buy_reply>다음 기회를 기다리겠습니다
+<buy_reply>돈이 없는 거야?
+<buy_reply>구두쇠
+<buy_reply>돈이 모자랍니다…
+<buy_reply>돈 벌어서 다시 와 줘
+<buy_reply>저금은 없는 거야?
